@@ -1,0 +1,5 @@
+Coloque aqui as capas dos jogos em JPG (ideal 1600x900 ou maior), com estes nomes exatos:
+breakers.jpg, top-racer.jpg, rage-of-the-dragons.jpg, accolade-sports.jpg, bem-feito.jpg,
+adore.jpg, mists-of-noyah.jpg, sokolor.jpg, project-prototype.jpg, operacao-stiglitz.jpg,
+mamore.jpg, valor-do-respeito.jpg, ajuste-final.jpg, parque-dos-horrores.jpg
+Sem a imagem, o site mostra uma capa tipografica colorida no lugar.

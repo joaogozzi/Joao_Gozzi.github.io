@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>João Paulo Gozzi — Game & UI Programmer</title>
+<meta name="claude:search" content="Personal portfolio website for a game programmer focused on UI and gameplay. Visitors browse shipped console and PC games in a console-style game select menu that works with arrow keys or a gamepad, then see student projects on a semester timeline. Dark, cinematic look with big condensed titles.">
+<meta name="description" content="João Paulo Gozzi — game programmer focused on UI and gameplay. Shipped titles on PlayStation, Xbox, Nintendo Switch and Steam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080a14;--panel:#12162a;--line:#262c48;--ink:#eef0fa;--mute:#9aa1c2;--rose:#ff3d6e;--cyan:#5ee1ff;--disp:"Big Shoulders Display",Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);line-height:1.02;margin:0;font-weight:800}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:rgba(8,10,20,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.mark{font-family:var(--disp);font-weight:900;font-size:24px;text-decoration:none;letter-spacing:.01em}
+.mark span{color:var(--rose)}
+.top nav{display:flex;gap:clamp(12px,3vw,28px);font-weight:500}
+.top nav a{text-decoration:none;color:var(--mute);padding:10px 0}
+.top nav a:hover{color:var(--ink)}
+@media(max-width:520px){.top nav a.opt{display:none}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="mark" href="#">JPG<span>.</span></a>
+  <nav><a href="#shipped">Shipped</a><a href="#school">Student work</a><a class="opt" href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{padding:clamp(48px,9vw,110px) 0 clamp(28px,5vw,48px);position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 85% 0%,rgba(255,61,110,.18),transparent 70%),radial-gradient(50% 70% at 0% 100%,rgba(94,225,255,.10),transparent 70%);pointer-events:none}
+.hero h1{font-size:clamp(56px,11vw,148px);font-weight:900;letter-spacing:-.01em;position:relative}
+.hero h1 em{font-style:normal;display:block;-webkit-text-stroke:2px var(--ink);color:transparent}
+.hero p{max-width:620px;font-size:clamp(17px,2vw,20px);color:var(--mute);margin:24px 0 0;position:relative}
+.hero p b{color:var(--ink);font-weight:500}
+</style>
+<section class="hero"><div class="wrap">
+  <h1>João Paulo <em>Gozzi</em></h1>
+  <p><b>Game programmer focused on UI and gameplay.</b> Sole UI programmer on four classic collections, plus gameplay and console porting work on games shipped to PlayStation, Xbox, Nintendo Switch and Steam.</p>
+</div></section>
+
+<style>
+#shipped{padding-bottom:clamp(48px,8vw,96px)}
+.stage{position:relative;border-radius:6px;overflow:hidden;background:#000;aspect-ratio:2.2/1;min-height:420px;border:1px solid var(--line)}
+.stage .bd{position:absolute;inset:0;transition:opacity .5s}
+.stage .bd img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,12,.95) 0%,rgba(5,6,12,.75) 45%,rgba(5,6,12,.1) 100%),linear-gradient(0deg,rgba(5,6,12,.8),transparent 40%)}
+.info{position:absolute;inset:0;z-index:2;padding:clamp(20px,4vw,48px);display:flex;flex-direction:column;justify-content:flex-end;max-width:640px}
+.role{display:inline-block;align-self:flex-start;background:var(--rose);color:#fff;font-weight:700;font-size:14px;padding:4px 10px;border-radius:3px}
+.info h2{font-size:clamp(40px,6vw,76px);font-weight:900;margin:12px 0 6px}
+.studio{color:var(--mute);font-size:15px;margin:0 0 12px}
+.info ul{margin:0 0 18px;padding-left:18px;color:#d4d8ee}
+.info li{margin:2px 0}
+.plats{display:flex;flex-wrap:wrap;gap:8px}
+.plats a{text-decoration:none;font-size:14px;font-weight:500;border:1px solid rgba(255,255,255,.3);padding:8px 12px;border-radius:3px;min-height:40px;display:inline-flex;align-items:center;background:rgba(0,0,0,.35)}
+.plats a:hover{border-color:var(--cyan);color:var(--cyan)}
+.shelf{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 4px 12px;margin-top:4px}
+.tile{flex:0 0 clamp(150px,20vw,210px);scroll-snap-align:start;aspect-ratio:16/10;border:0;padding:0;cursor:pointer;border-radius:5px;overflow:hidden;position:relative;background:#000;color:var(--ink);transition:transform .2s,box-shadow .2s;opacity:.6}
+.tile img,.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile[aria-selected=true]{opacity:1;transform:translateY(-4px);box-shadow:0 0 0 3px var(--cyan),0 12px 30px rgba(94,225,255,.25)}
+.tile:hover{opacity:1}
+.cover{position:absolute;inset:0;display:flex;align-items:flex-end;padding:12px;text-align:left}
+.cover b{font-family:var(--disp);font-weight:900;font-size:clamp(18px,2.2vw,24px);line-height:1;position:relative;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.cover img+b{display:none}
+.hint{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:14px}
+.hint kbd{font:inherit;border:1px solid var(--line);border-radius:3px;padding:1px 7px;color:var(--ink)}
+.pad{color:var(--cyan)}
+.sechead{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 0 20px;flex-wrap:wrap}
+.sechead h2{font-size:clamp(36px,5vw,56px)}
+@media(max-width:700px){.stage{aspect-ratio:auto;min-height:540px}.stage::after{background:linear-gradient(0deg,rgba(5,6,12,.97) 0%,rgba(5,6,12,.85) 55%,rgba(5,6,12,.2) 100%)}}
+</style>
+<section id="shipped"><div class="wrap">
+  <div class="sechead"><h2>Shipped games</h2><div class="hint"><span>Browse with <kbd>←</kbd> <kbd>→</kbd> or a controller</span><span class="pad" id="pad" hidden>Controller connected</span></div></div>
+  <div class="stage" id="stage"><div class="bd" id="bd"></div><div class="info" id="info" aria-live="polite"></div></div>
+  <div class="shelf" id="shelf" role="tablist" aria-label="Shipped games"></div>
+</div></section>
+
+<style>
+#school{padding:clamp(48px,8vw,96px) 0;background:var(--panel);border-block:1px solid var(--line)}
+#school .lead{color:var(--mute);max-width:620px;margin:0 0 36px}
+.tl{display:grid;gap:18px}
+.proj{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.4fr);gap:24px;align-items:start;padding:22px 0;border-top:1px solid var(--line)}
+.sem{font-family:var(--disp);font-weight:800;font-size:22px;color:var(--rose);line-height:1.1}
+.sem small{display:block;font-family:Figtree,sans-serif;font-size:13px;font-weight:500;color:var(--mute);margin-top:4px}
+.pthumb{position:relative;aspect-ratio:16/9;border-radius:5px;overflow:hidden;background:#000}
+.proj h3{font-size:clamp(28px,3.4vw,38px);margin-bottom:6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.meta span{font-size:13px;background:var(--bg);border:1px solid var(--line);padding:3px 9px;border-radius:3px;color:#cfd3ea}
+.meta .r{border-color:var(--cyan);color:var(--cyan)}
+.proj ul{margin:0 0 12px;padding-left:18px;color:#cfd3ea}
+.play{font-weight:700;color:var(--cyan);text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.play:hover{text-decoration:underline}
+@media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}.sem{display:flex;gap:10px;align-items:baseline}.sem small{margin:0}}
+</style>
+<section id="school"><div class="wrap">
+  <div class="sechead"><h2>Student work</h2></div>
+  <p class="lead">Six team projects from my bachelor's degree with Drim Tim, from character art in second semester to gameplay programming on a year-long final project.</p>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+#about{padding:clamp(56px,9vw,110px) 0}
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+#about h2{font-size:clamp(40px,6vw,72px)}
+#about p{font-size:18px;color:#d4d8ee;margin:0 0 16px;max-width:62ch}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.skills span{border:1px solid var(--line);padding:6px 12px;border-radius:3px;font-size:15px}
+@media(max-width:820px){#about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <div>
+    <p>I'm a game programmer who likes the parts of a game players touch most: menus, HUDs and the feel of moving through them. On Breakers Collection, Top Racer Collection, Rage of the Dragons and Accolade Sports Collection I was the sole UI programmer, owning every in-game interface from design to maintenance.</p>
+    <p>I've also built gameplay systems, character AI and cutscenes for Bem Feito, and helped bring Adore, Mists of Noyah and Sokolor to consoles, including localization and UI performance work.</p>
+    <div class="skills"><span>Unity (C#)</span><span>UI programming</span><span>Gameplay systems</span><span>Console porting</span><span>Localization</span><span>Cutscenes &amp; dialogue</span></div>
+  </div>
+</div></section>
+
+<style>
+#contact{padding:clamp(56px,9vw,110px) 0;background:linear-gradient(160deg,#2a0b1a 0%,var(--bg) 60%);border-top:1px solid var(--line)}
+#contact h2{font-size:clamp(48px,9vw,120px);font-weight:900}
+#contact p{color:var(--mute);font-size:18px;margin:16px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:4px;font-weight:700;text-decoration:none;font-size:17px}
+.cta .p{background:var(--rose);color:#fff}
+.cta .p:hover{background:#ff5c85}
+.cta .s{border:1px solid var(--line)}
+.cta .s:hover{border-color:var(--cyan);color:var(--cyan)}
+footer{padding:24px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+<section id="contact"><div class="wrap">
+  <h2>Let's make games.</h2>
+  <p>Open to game programming and UI programming roles. Write to joaogozzi@gmail.com</p>
+  <div class="cta"><a class="p" href="mailto:joaogozzi@gmail.com">Email me</a><a class="s" href="https://www.linkedin.com/in/joaogozzi/" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></section>
+<footer><div class="wrap">© <span id="yr">2026</span> João Paulo Gozzi</div></footer>
+
+<script>
+{
+const PS='PlayStation 4 | 5',XB='Xbox One | Series X|S',NS='Nintendo Switch',ST='PC (Steam)';
+const UI=['Sole UI programmer: designed, implemented and maintained every in-game user interface system.'];
+const shipped=[
+ {id:'breakers',t:'Breakers Collection',r:'UI Programmer',h:350,res:UI,p:[[PS,'https://store.playstation.com/pt-br/product/UP2158-PPSA08515_00-BREAKERSCOLECNA5'],[XB,'https://www.xbox.com/pt-BR/games/store/breakers-collection/9N6HWMGBW7T1'],[NS,'https://www.nintendo.com/pt-br/store/products/breakers-collection-switch/'],[ST,'https://store.steampowered.com/app/1786230/Breakers_Collection/']]},
+ {id:'top-racer',t:'Top Racer Collection',r:'UI Programmer',h:215,res:UI,p:[[PS,'https://store.playstation.com/pt-br/concept/10009754'],[XB,'https://www.xbox.com/pt-BR/games/store/top-racer-collection/9NZLT08MN2P6'],[NS,'https://www.nintendo.com/pt-br/store/products/top-racer-collection-switch/'],[ST,'https://store.steampowered.com/app/2214000/Top_Racer_Collection/']]},
+ {id:'rage-of-the-dragons',t:'Rage of the Dragons',r:'UI Programmer',h:18,res:UI,p:[[PS,'https://store.playstation.com/pt-br/concept/10010913'],[XB,'https://www.xbox.com/pt-br/games/store/rage-of-the-dragons-neo/9nzcckhrzcvm'],[NS,'https://www.nintendo.com/pt-br/store/products/rage-of-the-dragons-neo-switch/'],[ST,'https://store.steampowered.com/app/2892130/Rage_of_the_Dragons_NEO/']]},
+ {id:'accolade-sports',t:'Accolade Sports Collection',r:'UI Programmer',h:140,res:UI,p:[[PS,'https://store.playstation.com/pt-br/concept/10012814'],[XB,'https://www.xbox.com/pt-br/games/store/accolade-sports-collection-qubyte-classics/9p8clkskhtpv'],[NS,'https://www.nintendo.com/pt-br/store/products/accolade-sports-collection-qubyte-classics-switch/']]},
+ {id:'bem-feito',t:'Bem Feito',r:'Gameplay Programmer',h:45,dev:'OiCabie, QUByte',pub:'QUByte',res:['Implemented core gameplay systems','Developed character AI and behavior logic','Programmed cutscenes and dialogue systems'],p:[[PS,'https://store.playstation.com/pt-br/concept/10004391']]},
+ {id:'adore',t:'Adore',r:'Porting',h:290,dev:'Cadabra',pub:'QUByte',res:['Assisted in porting the game across platforms','Implemented and supported localization','Optimized user interface performance and usability'],p:[[PS,'https://store.playstation.com/pt-br/product/UP2158-PPSA16424_00-QUBYTEADOREPS5NA']]},
+ {id:'mists-of-noyah',t:'Mists of Noyah',r:'Porting',h:175,dev:'Pyxeralia',pub:'QUByte',res:['Game porting'],p:[[PS,'https://store.playstation.com/pt-br/concept/10005542'],[XB,'https://www.xbox.com/pt-BR/games/store/mists-of-noyah/9ntkrpcd7nvc']]},
+ {id:'sokolor',t:'Sokolor',r:'Porting',h:265,dev:'Gray Boss',pub:'QUByte',res:['Game porting'],p:[[PS,'https://store.playstation.com/pt-br/product/UP7958-CUSA41755_00-SOKOLORGAMEPS4NA'],[XB,'https://www.xbox.com/pt-BR/games/store/sokolor/9PDKCJQ4MQXZ']]}
+];
+const school=[
+ {id:'project-prototype',t:'Project: Prototype',s:'Final project',d:'~1 year',e:'Unity 3D',r:'Gameplay Programmer',g:'3D platformer',n:6,h:200,res:["Collaborated on the game's concept, story and narrative","Developed gameplay systems and core game functionality"],u:'https://drive.google.com/file/d/1gttkLDvIofBzcOqLp5147zPMmLKlP3L6/view?usp=sharing',lk:'Download build'},
+ {id:'operacao-stiglitz',t:'Operação: Stiglitz',s:'6th semester',d:'~4 months',e:'Unity 3D',r:'Gameplay Programmer',g:'Third-person shooter',n:7,h:10,res:['Implemented gameplay mechanics','Designed and assembled levels in the engine editor'],u:'https://vhfsousa.itch.io/operacao-stiglitz'},
+ {id:'mamore',t:'Mamoré — The Untold Story',s:'5th semester',d:'~4 months',e:'Unity 3D',r:'Gameplay Programmer',g:'Puzzle, investigation, thriller',n:7,h:160,res:['Implemented gameplay mechanics and systems','Developed and integrated cinematic cutscenes','Designed and assembled environments','Crafted lighting and post-processing for atmosphere'],u:'https://vhfsousa.itch.io/mamore-the-untold-story'},
+ {id:'valor-do-respeito',t:'Valor do Respeito',s:'4th semester',d:'~4 months',e:'Unity 2D',r:'Gameplay Programmer',g:'Puzzle, serious game',n:6,h:40,res:['Implemented gameplay mechanics','Designed and assembled levels in the engine editor'],u:'https://vhfsousa.itch.io/valor-do-respeito'},
+ {id:'ajuste-final',t:'Ajuste Final',s:'3rd semester',d:'~4 months',e:'Unity 2D',r:'Gameplay Programmer, Artist',g:'2D platformer',n:7,h:120,res:['Contributed to gameplay mechanics','Created environment assets'],u:'https://vhfsousa.itch.io/ajuste-final'},
+ {id:'parque-dos-horrores',t:'Parque dos Horrores',s:'2nd semester',d:'~4 months',e:'Unity 2D',r:'Character Artist',g:'2D shooter',n:7,h:300,res:['Art for enemies','Art for collectibles'],u:'https://vhfsousa.itch.io/parque-dos-horrores'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bg=h=>`background:radial-gradient(120% 90% at 80% 10%,hsl(${h} 85% 45%) 0%,transparent 55%),radial-gradient(90% 80% at 0% 100%,hsl(${(h+40)%360} 70% 25%) 0%,transparent 60%),linear-gradient(135deg,hsl(${h} 50% 14%),#05060c)`;
+const cover=(p,big)=>`<div class="cover" style="${bg(p.h)}"><img src="assets/covers/${p.id}.jpg" alt="" loading="lazy" onerror="this.remove()"><b>${big?'':esc(p.t)}</b></div>`;
+
+const shelf=document.getElementById('shelf'),bd=document.getElementById('bd'),info=document.getElementById('info');
+shelf.innerHTML=shipped.map((p,i)=>`<button class="tile" role="tab" id="t-${p.id}" aria-selected="false" aria-label="${esc(p.t)}" data-i="${i}">${cover(p)}</button>`).join('');
+const tiles=[...shelf.children];
+let cur=-1;
+function pick(i,focus){
+  i=(i+shipped.length)%shipped.length; if(i===cur) return; cur=i; const p=shipped[i];
+  tiles.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});
+  bd.style.opacity=0;
+  setTimeout(()=>{bd.innerHTML=cover(p,true);bd.style.opacity=1},180);
+  const studio=p.dev?`<p class="studio">Developer: ${esc(p.dev)} · Publisher: ${esc(p.pub)}</p>`:'';
+  info.innerHTML=`<span class="role">${esc(p.r)}</span><h2>${esc(p.t)}</h2>${studio}<ul>${p.res.map(r=>`<li>${esc(r)}</li>`).join('')}</ul><div class="plats">${p.p.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>`;
+  tiles[i].scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'});
+  if(focus) tiles[i].focus({preventScroll:true});
+}
+shelf.addEventListener('click',e=>{const t=e.target.closest('.tile');if(t)pick(+t.dataset.i)});
+shelf.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();pick(cur+1,true)}if(e.key==='ArrowLeft'){e.preventDefault();pick(cur-1,true)}});
+const sec=document.getElementById('shipped');
+document.addEventListener('keydown',e=>{
+  if(e.target.closest('input,textarea,.shelf'))return;
+  const r=sec.getBoundingClientRect(); if(r.top>innerHeight*.6||r.bottom<innerHeight*.3)return;
+  if(e.key==='ArrowRight')pick(cur+1); if(e.key==='ArrowLeft')pick(cur-1);
+});
+pick(0);
+
+// Gamepad: d-pad / left stick moves the selection, A opens the first store link
+const pad=document.getElementById('pad');let last=0,prevA=false,raf=0;
+function poll(t){
+  const g=[...(navigator.getGamepads?navigator.getGamepads():[])].find(Boolean);
+  if(!g){raf=0;return}
+  const x=g.axes[0]||0,L=g.buttons[14]?.pressed||x<-.5,R=g.buttons[15]?.pressed||x>.5,A=g.buttons[0]?.pressed;
+  if((L||R)&&t-last>220){pick(cur+(R?1:-1));last=t}
+  if(A&&!prevA){const a=info.querySelector('.plats a');if(a)window.open(a.href,'_blank','noopener')}
+  prevA=A;raf=requestAnimationFrame(poll);
+}
+addEventListener('gamepadconnected',()=>{pad.hidden=false;if(!raf)raf=requestAnimationFrame(poll)});
+addEventListener('gamepaddisconnected',()=>{pad.hidden=true});
+
+document.getElementById('tl').innerHTML=school.map(p=>`<article class="proj">
+  <div class="sem">${esc(p.s)}<small>${esc(p.d)}</small></div>
+  <div class="pthumb">${cover(p)}</div>
+  <div><h3>${esc(p.t)}</h3>
+   <div class="meta"><span class="r">${esc(p.r)}</span><span>${esc(p.e)}</span><span>${esc(p.g)}</span><span>Team of ${p.n}</span></div>
+   <ul>${p.res.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
+   <a class="play" href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.lk||'Play on itch.io')}</a></div>
+</article>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
